@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>후원하기</title>
+
+    <style>
+        body {
+            background: #1f1f1f;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        .box {
+            margin-top: 100px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        button {
+            padding: 15px 30px;
+            background: #FFEB00;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>💖 후원하기</h1>
+
+    <form action="/donate" method="POST">
+        <input type="text" name="name" placeholder="닉네임 입력" required><br>
+        <input type="number" name="amount" placeholder="금액 입력" required><br>
+        <button type="submit">후원하고 결제하기</button>
+    </form>
+
+    <p style="margin-top:30px;">QR코드 👇</p>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data={{ kakao_link }}">
+</div>
+
+</body>
+</html>
